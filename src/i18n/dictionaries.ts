@@ -77,7 +77,12 @@ export const dictionaries = {
       },
     },
     footer: {
+      brandName: 'SmartOSC',
       tagline: 'Đối tác chính thức của Zoho tại Việt Nam',
+      description:
+        'SmartOSC đồng hành cùng hàng trăm doanh nghiệp Việt Nam trong hành trình triển khai và khai thác hệ sinh thái Zoho.',
+      eventHeading: 'Sự kiện',
+      connectHeading: 'Kết nối',
       hashtag: '#ZoholicsVietnam2026',
       rights: '© 2026 SmartOSC. All rights reserved.',
     },
@@ -156,7 +161,12 @@ export const dictionaries = {
       },
     },
     footer: {
+      brandName: 'SmartOSC',
       tagline: 'Official Zoho Partner in Vietnam',
+      description:
+        'SmartOSC helps hundreds of Vietnamese businesses implement and get the most out of the Zoho ecosystem.',
+      eventHeading: 'Event',
+      connectHeading: 'Connect',
       hashtag: '#ZoholicsVietnam2026',
       rights: '© 2026 SmartOSC. All rights reserved.',
     },
