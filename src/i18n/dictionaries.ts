@@ -127,7 +127,7 @@ export const dictionaries = {
         title: 'About SmartOSC',
         intro:
           'SmartOSC is the official Zoho partner in Vietnam, trusted by hundreds of businesses on their digital transformation journey.',
-        body: 'Placeholder content. See REQUIREMENT.md §2.2 for the full content scope.',
+        body: 'We lead the digital transformatio SmartOSC has launched over 1000+ eCommerce websites with more than 100 partners worldwide since our humble beginnings. What began with only 3 team members is now a multi-national organization with 1000+ employees. We have earned some of the highest awards from our world-class enterprise services.',
       },
       products: {
         title: 'Zoho Products',
